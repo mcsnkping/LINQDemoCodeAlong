@@ -4,9 +4,9 @@
     {
         static void Main(string[] args)
         {
-            //    Demo.SwearFilter();
-
-            Demo.SomePeople();
+            //Demo.SwearFilter();
+            //Demo.SomePeople();
+            Demo.EvenNumbers();
 
 
         }

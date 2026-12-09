@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Security.Cryptography.X509Certificates;
 using System.Text;
 using System.Threading.Channels;
 
@@ -45,6 +46,23 @@ namespace LINQDemo
             {
                 Console.WriteLine($"{person.Name.PadRight(8)} \t {person.Age} \t {person.City}");
             }
+
         }
+
+        public static void EvenNumbers()
+        {
+            int[] numbers = new int[] { 3, 16, 22, 4, 3, 66, 55, 34, 32, 14, 57 };
+
+            var evenNumbersQuery = from myNum in numbers
+                                   where myNum % 2 == 0
+                                   select myNum;
+
+            foreach(int number in evenNumbersQuery)
+            {
+                Console.WriteLine(number);
+            }
+
+        }
+
     }
 }
