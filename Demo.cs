@@ -33,16 +33,18 @@ namespace LINQDemo
                 Console.WriteLine($"{person.Name.PadRight(8)} \t {person.Age} \t {person.City}");
             }
 
-
             Console.WriteLine("----------");
 
-            var resultPersonLambda = persons.Where(person => person.Age > 20 && (person.City == "Stockholm" || person.City == "Malmö"));
+            var resultPersonLambda = persons
+                                                .Where(person => person.Age > 20 && (person.City == "Stockholm" || person.City == "Malmö"))
+                                                .OrderBy(persons => persons.Name);
+
+
+
             foreach (var person in resultPersonLambda)
             {
                 Console.WriteLine($"{person.Name.PadRight(8)} \t {person.Age} \t {person.City}");
             }
-
         }
-
     }
 }
