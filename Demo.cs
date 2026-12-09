@@ -34,7 +34,7 @@ namespace LINQDemo
                 Console.WriteLine($"{person.Name.PadRight(8)} \t {person.Age} \t {person.City}");
             }
 
-            Console.WriteLine("----------");
+            Console.WriteLine("----LAMBDA BELOW------");
 
             var resultPersonLambda = persons
                                                 .Where(person => person.Age > 20 && (person.City == "Stockholm" || person.City == "Malmö"))
@@ -59,6 +59,20 @@ namespace LINQDemo
                                    select myNum;
 
             foreach(int number in evenNumbersQuery)
+            {
+                Console.WriteLine(number);
+            }
+
+            Console.WriteLine("---------LAMBDA BELOW---------");
+
+            var evenNumbersLambda = numbers
+                .Where(MyNum => MyNum % 2 == 0)
+                .OrderByDescending(MyNum => MyNum);
+            
+
+
+
+            foreach (int number in evenNumbersLambda)
             {
                 Console.WriteLine(number);
             }
