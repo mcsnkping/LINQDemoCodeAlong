@@ -32,6 +32,20 @@ namespace LINQDemo.Models
                     Console.WriteLine(parkingHousesSlot.CityName.PadRight(8) + "\t" + parkingHousesSlot.ParkingHouseName.PadRight(8) + "\t" + parkingHousesSlot.ElectricSlot);
                 }
 
+                int totalElectricSlots = result.Where(s => s.ElectricSlot == true).Count();
+                Console.WriteLine("Antal eluttag i sverige: " + totalElectricSlots);
+
+                var slotsPerCity = from
+                                   eSlots in result
+                                   where
+                                   eSlots.ElectricSlot == true
+                                   group
+                                   eSlots by eSlots.CityName;
+
+                foreach(var group in slotsPerCity)
+                {
+                    Console.WriteLine(group.Key + ": " + group.Count());
+                }
             }
         }
     }
