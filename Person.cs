@@ -21,7 +21,7 @@ namespace LINQDemo
         {
             List<Person> persons = new();
             
-            persons.Add(new Person("Johansson", 36, "Sthml"));
+            persons.Add(new Person("Johansson", 36, "Stockholm"));
             persons.Add(new Person("Andersson", 42, "Göteborg"));
             persons.Add(new Person("Pettersson", 17, "Malmö"));
             persons.Add(new Person("Carlsson", 56, "Stockholm"));
