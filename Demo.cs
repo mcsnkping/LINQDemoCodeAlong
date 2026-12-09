@@ -55,6 +55,7 @@ namespace LINQDemo
 
             var evenNumbersQuery = from myNum in numbers
                                    where myNum % 2 == 0
+                                   orderby myNum descending
                                    select myNum;
 
             foreach(int number in evenNumbersQuery)
