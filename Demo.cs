@@ -18,5 +18,21 @@ namespace LINQDemo
                 Console.Write(s + " ");
             }
         }
+
+        public static void SomePeople()
+        {
+            List<Person> persons = Person.GetPersons();
+            var resultsPersonQuery = from person in persons
+                                     where
+                                     person.Age > 20
+                                     select person;
+
+            foreach (var person in resultsPersonQuery)
+            {
+                Console.WriteLine(person.Name + " " + person.Age + " " + person.City);
+            }
+        }
+
+
     }
 }

@@ -4,7 +4,13 @@
     {
         static void Main(string[] args)
         {
-            Demo.SwearFilter();
+            //    Demo.SwearFilter();
+
+            Demo.SomePeople();
+
+
         }
+
+
     }
 }
