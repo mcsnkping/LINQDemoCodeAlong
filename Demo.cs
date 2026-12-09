@@ -24,12 +24,12 @@ namespace LINQDemo
             List<Person> persons = Person.GetPersons();
             var resultsPersonQuery = from person in persons
                                      where
-                                     person.Age > 20
+                                     person.Age > 20 && person.City == "Stockholm" || person.City == "Malmö"
                                      select person;
 
             foreach (var person in resultsPersonQuery)
             {
-                Console.WriteLine(person.Name + " " + person.Age + " " + person.City);
+                Console.WriteLine($"{person.Name.PadRight(8)} \t {person.Age} \t {person.City}");
             }
         }
 
