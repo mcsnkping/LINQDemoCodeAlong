@@ -1,4 +1,6 @@
-﻿namespace LINQDemo
+﻿using LINQDemo.Models;
+
+namespace LINQDemo
 {
     internal class Program
     {
@@ -6,9 +8,10 @@
         {
             //Demo.SwearFilter();
             //Demo.SomePeople();
-            Demo.EvenNumbers();
-
-
+            //Demo.EvenNumbers();
+            //Grouping.GroupEvenOdd();
+            //Grouping.GroupPeople();
+            JoinDemo.GetOutletCity();
         }
 
 
