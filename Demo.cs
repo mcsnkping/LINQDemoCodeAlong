@@ -8,7 +8,7 @@ namespace LINQDemo
     {
         public static void SwearFilter()
         {
-            string[] strings = "Det var en gång en förbaskad jäkla gubbe".Split(" ");
+            string[] strings = "Det var en gång en förbaskad jäkla gubbe".Split(" "); 
         }
     }
 }
